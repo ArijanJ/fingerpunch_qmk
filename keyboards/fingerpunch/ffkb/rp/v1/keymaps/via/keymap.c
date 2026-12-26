@@ -238,11 +238,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // ╭──────────────────────────────────────────────────────╮ ╭──────────────────────────────────────────────────────╮
         SYM_TAB, KC_W, KC_L, KC_Y, KC_P, KC_B, KC_Z, KC_F, KC_O, KC_U, KC_QUOTE, KC_MINUS,
         // ├──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────┤
-        KC_LCTL, KC_C, KC_R, KC_S, KC_T, KC_G, KC_M, KC_N, KC_E, KC_I, KC_A, KC_BSPC,
+        C(KC_BSPC), KC_C, KC_R, KC_S, KC_T, KC_G, KC_M, KC_N, KC_E, KC_I, KC_A, KC_BSPC,
         // ├──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────┤
-        SFT_ESC, KC_Q, KC_J, KC_V, KC_D, KC_K, KC_X, KC_H, KC_SLSH, KC_COMM, KC_DOT, XXXXXXX,
+        SFT_ESC, KC_Q, KC_J, KC_V, KC_D, KC_K, KC_X, KC_H, KC_SLSH, KC_COMM, KC_DOT, DELWORDBACK,
         // ╰──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────╯
-        _______, OSS_THUMB, KC_SPC, OSS_THUMB, NAV_ENT, SPC_NUM, XXXXXXX, _______
+        _______, OSS_THUMB, KC_SPC, SPACESHIFT, NAV_ENT, SPC_NUM, XXXXXXX, _______
 
         //                            ╰───────────────────────────╯ ╰──────────────────╯
         ),
